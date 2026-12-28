@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hammerlight Curling Club — aurora lake curling vs the rival skip</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%232b5ea8'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%23f4f1e6'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23c62f3b'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; background: #0d1f31; min-height: 100vh; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center;
+         font-family: Georgia, "Times New Roman", serif; color: #f6efdd; }
+  canvas { width: min(1280px, 100vw); height: auto; display: block;
+           box-shadow: 0 18px 60px rgba(0,0,0,0.55); border-radius: 10px; }
+  p.controls { margin: 10px 16px 14px; font-size: 15px; text-align: center; color: #cfe0ee; }
+  p.controls b { color: #ffd98a; }
+</style>
+</head>
+<body>
+<canvas id="rink" width="1280" height="480"></canvas>
+<p class="controls">
+  <b>Mouse</b> aim the curl line · <b>W/S</b> weight · <b>A/D</b> spin ·
+  <b>Space / click</b> release · <b>sweep</b> with fast mouse wiggles or hold Space ·
+  <b>H</b> help · <b>P</b> pause · <b>1/2/3</b> difficulty · <b>R</b> restart
+</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
